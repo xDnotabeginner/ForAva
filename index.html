@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<lang="en">
+<head>
+
+<div id="Message">
+        <title>Operation: Birthday</title>
+
+        <style>
+            title {
+                font-size: 24px;
+                color: #8e22fa;
+            }
+            body {
+                background-color: linear-gradient(135deg, #e19fff 0%, #f74311 100%);
+                color: #e9d5ff;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                overflow-x: hidden;
+            }
+
+            section {
+                padding: 80px 20px;
+            }
+
+            h1 , h2{
+                color: #c084fc;
+            }
+
+            .box {
+                background-color: #1a1a2e;
+                margin: 20px auto;
+                padding: 25px;
+                width: 70%;
+                border-radius: 12px;
+                box-shadow: 0 0 20px rgba(147, 51, 234, 0.3);
+            }
+
+            .button {
+                background-color: #9333ea;
+                color: white;
+                padding: 12px 25px;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                margin: 10px auto;
+                display: block;
+                transition: 0.3s;
+            }
+
+            .button:hover {
+                background-color: #7e22ce;
+                transform: scale(1.1);
+            }
+
+            #rejectBtn {
+                position: static;
+            }
+
+            .rejectBtn:hover {
+                background-color: #e60b0b;
+                color: #422681;
+                transform: scale(1.1);
+            }
+        </style>
+    </head>
+
+    <body>
+
+    <section>
+        <div>
+            <div class="box">
+                <h>💜 MISSION: Make Ava smile!! 💜</h>
+                    <style>
+                        .box {
+                            background: linear-gradient(180deg , #9736f8, #fca6ff);
+                            border-radius: 12%;
+                            box-shadow: 0 0 30px rgba(200,100,255,0.4);
+                            backdrop-filter: blur(8px);
+                            text-align: center;
+                            margin: auto;
+                        }
+                        h   {
+                            font-size: 2rem;
+                            color: #ffffff;
+                            text-align: center;
+                            margin: 100px 0;
+                        }
+                    </style>
+        </div>
+        <h1>Operation Birthday Activated</h1>
+            <style>
+                h1  {
+                    font-size: 2rem;
+                    color: #b701ff;
+                    text-align: center;
+                    margin: 10px 0;
+                }
+            </style>
+        <button class="button" onclick="alert('Mission Started 💜')">
+            Start Mission
+        </button>
+    </section>
+
+    <section>
+        <h2>🎮 PLAYER STATS 🎮</h2>
+        <div class="box">
+            <p2>
+                Name: Ava<br>
+                Class: Elite Developer/Gamer<br>
+                Specialty: Best Developer/Gamer<br>
+                Likes being: Silly.<br>
+                Special Ability: Distracts Me Mid-Game<br>
+                Favorite Squadmate: ME<br>
+                Status: One in 10000 trillion^^^100<br>
+            </p2>
+
+            <Style>
+                p2 {
+                    font-size: 1rem;
+                    color: #ffffff;
+                    text-align: center;
+                    margin: 10px 0;
+                }
+            </Style>
+        </div>
+    </section>
+    <section>
+        <h3>💜 MESSAGE FROM HQ 💜</h3>
+        <style>
+            h3 {
+                color: #7700ff;
+                font-size: 1.5rem;
+                margin-bottom: 20px;
+            }
+        </style>
+        <div class="box">
+            <p3>
+                I know this is online.<br><br>
+                i dont want to write this long because you prob dont want to read so ill keep it short.<br><br>
+                And I dont have enough money or courage to buy something big for you right now and your smart enough to know why is that.. [if u dont lmkk]<br><br>
+
+                But I had time.<br>
+                And effort.<br>
+                And skill.<br>
+                And I wanted to spend it on you.<br><br>
+
+                Your not just someone I game with.<br>
+                Your not just someone I talk or code with.<br><br>
+
+                Youre the person who makes everything more fun,
+                more interesting, and honestly..better.. maybe my life too.
+                You might not know how i feel from deep inside that i have someone like you in my life just thinking about you makes my day.
+                Never forget that i care about you and ill always be here for you no matter the time or the situation.<br><br>
+                judging? nah forget i dont judge people because i know how difficult life can get.<br><br>
+
+                If life was a co-op campaign,<br>
+                I would choose you as my teammate every time.<br><br>
+
+                Happy Birthday , Ava💜 this is the least i can do for you silly [as of noww] even though you deserve a better gift!! 
+            </p3>
+        </div>
+
+        <button class="button" onclick="acceptMission()">
+            Accept 💜
+        </button>
+
+        <button id="rejectBtn" class="button" onclick="moveReject()">
+            Reject
+        </button>
+    </section>
+
+    <script>
+        let moveCount = 0;
+
+        function moveReject() {
+            const rejectBtn = document.getElementById("rejectBtn");
+            moveCount++;
+
+            if (moveCount <= 1) {
+                rejectBtn.style.position = "absolute";
+                rejectBtn.style.top = Math.random() * (window.innerHeight - 60) + "px";
+                rejectBtn.style.left = Math.random() * (window.innerWidth - 120) + "px";
+                alert("The button faded away like my every problem when i met you!! Try and find the button.... Its maybe up there? or maybe somewhere in front of your eyes?")
+            } 
+
+            else if (moveCount <= 2) {
+                rejectBtn.style.position = "absolute";
+                rejectBtn.style.top = Math.random() * (window.innerHeight - 60) + "px";
+                rejectBtn.style.left = Math.random() * (window.innerWidth - 120) + "px";
+                alert("Sorrry for annoying youu but maybe a little more this time :DD");
+            }
+
+            else if (moveCount === 3) {
+                alert("⚠ System Warning: Rejection detected.\nAre you sure, Commander?");
+            } 
+            else {
+                rejectBtn.remove();
+                alert("You can reject the mission... [ofc no silly]\nBut I’ll always be here for you silly. Maybe Accept now silly?💜");
+                moveCount = 0;
+            }
+        }   
+
+        function acceptMission() {
+            alert("💜 Mission Accepted.\nCo-op Mode Activated.\nHappy Birthday, Silly! Campaign Contract extended to lifetime!! 💜");
+        }
+    </script>
+</div>
+    <div id="MainContent">
+        <div class="poetry-box">
+            <h3>Love you silllyy</h3>
+
+            <style>
+                #MainContent {
+                    display: none;
+                    position: fixed;
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(180deg, #ab03e4, #6a0dad);
+                    justify-content: center;
+                    align-items: center;
+                }
+                .poetry-box {
+                    background: rgb(254, 245, 255);
+                    backdrop-filter: blur(12px);
+                    padding: 40px;
+                    border-radius: 20px;
+                    text-align: center;
+                    max-width: 600px;
+                    box-shadow: 0 0 30px rgba(214, 124, 255, 0.4);
+                }
+                h3 {
+                    color: #7700ff;
+                    font-size: 1.5rem;
+                    margin-bottom: 20px;
+                }
+            </style>
+            <p4 style="line-height:1.6;">
+                
+            <style>
+                p4 {
+                    font-size: 0.8rem;
+                    color: #ffb6c1;
+                }
+            </style>
+
+            <h4>I will always be here for you, silly. Let's make a promise we will never leave each other!</h4>
+            <style>
+                h4{
+                    font-size: 1rem;
+                    color: #ff69b4;
+                }
+            </style>
+        </div>
+
+        <script>
+            const mainfornow = document.getElementById("MainContent");
+            mainfornow.style.display = "none";
+        </script>
+    </div>
+</div>
+
+<script>
+function acceptMission() {
+    const main = document.getElementById("Message");
+    const maincontent = document.getElementById("MainContent");
+
+    main.style.opacity = "0";
+
+    setTimeout(() => {
+        main.style.display = "none";
+        maincontent.style.display = "flex";
+    }, 800);
+}
+</script>
+
+<div style="position: fixed; bottom: 10px; width: 100%; text-align: center; font-size: 1rem; color: #ea00ff;">
+    Made with 💜 by ME [ Here i am to make this more cool!! ]
+
+</body>
+</html>
